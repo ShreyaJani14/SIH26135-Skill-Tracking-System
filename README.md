@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2025-orange?style=for-the-badge&logo=india&logoColor=white" />
+<img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2026-orange?style=for-the-badge&logo=india&logoColor=white" />
 <img src="https://img.shields.io/badge/Problem%20Statement-SIH%2026135-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Ministry-MSSDS%20%E2%80%A2%20MAHA--SKILL-green?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Ministry-MSSDS%20%E2%80%A2%20-green?style=for-the-badge" />
 
 # 🎓 SkillTrack
 ### Employment Outcomes, Skill Gaps & Impact of Skilling Initiatives
@@ -99,34 +99,34 @@ Today there is **no system** to track:
 ## 🧩 System Architecture
 
 ```
-┌────────────────────────────────────────────────────────────┐
-│                  REACT FRONTEND                    │
+┌───────────────────────────────────────────────────────────┐
+│                  REACT FRONTEND                           │
 │        Trainee │ Employer │ Provider │ Admin              │
 └───────────────────────────┬───────────────────────────────┘
-                           │ HTTPS / REST API
-          ┌───────────────▼───────────────┐
-          │    NODE.js / EXPRESS BACKEND    │
-          │                             │
-          │  Auth │ Controllers │ Routes    │
-          └─────┬────────────────────┬─────┘
-               │                    │ REST
-  ┌──────────▼────────┐  ┌────▼─────────────┐
-  │  8 Schemas          │  │  FastAPI Service   │
-  │  30+ Tables         │  │  ML Predictions     │
-  └───────────────────┘  └───────────────────┘
+                            │ HTTPS / REST API
+            ┌───────────────▼───────────────┐
+            │    NODE.js / EXPRESS BACKEND  │
+            │                               │
+            │  Auth │ Controllers │ Routes  │
+            └─────┬────────────────────┬────┘
+                  │                    │ REST
+       ┌──────────▼────────┐  ┌────▼─────────────┐
+       │  8 Schemas        │  │  FastAPI Service │
+       │  30+ Tables       │  │  ML Predictions  │
+       └───────────────────┘  └──────────────────┘
 ```
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology | Purpose |
-|-------|------------|---------|
-| **Frontend** | React 19 + React Router v7 + Vite | Multi-portal SPA |
-| **Backend** | Node.js + Express 5 + JWT + bcrypt | REST API + Auth |
-| **Database** | PostgreSQL via `pg` driver | Primary data store |
-| **AI/ML** | Python + FastAPI | Job matching, predictions, what-if |
-| **Analytics** | Python (KPI engine + feature pipelines) | Government metrics |
+|     Layer     |              Technology                 |              Purpose |
+|---------------|-----------------------------------------|------------------------------------|
+| **Frontend**  | React 19 + React Router v7 + Vite       | Multi-portal SPA                   |
+| **Backend**   | Node.js + Express 5 + JWT + bcrypt      | REST API + Auth                    | 
+| **Database**  | PostgreSQL via `pg` driver              | Primary data store                 |
+| **AI/ML**     | Python + FastAPI                        | Job matching, predictions, what-if |
+| **Analytics** | Python (KPI engine + feature pipelines) | Government metrics                 |
 
 ---
 
@@ -136,28 +136,28 @@ Today there is **no system** to track:
 
 ```
 ┌─────────────────────┐  ┌─────────────────────┐
-│  public              │  │  training            │
-│  users, trainees,    │  │  courses, enrollments│
-│  employers,          │  │  assessments,        │
-│  training_providers  │  │  attendance,certs    │
+│  public             │  │  training           │
+│  users, trainees,   │  │  courses,enrollments│
+│  employers,         │  │  assessments,       │
+│  training_providers │  │  attendance,certs   │
 └─────────────────────┘  └─────────────────────┘
 ┌─────────────────────┐  ┌─────────────────────┐
-│  employment          │  │  followup            │
-│  employment records  │  │  followups,responses │
-│  salary_history,     │  │  employment_status,  │
-│  evidence,verifs     │  │  attrition_reasons   │
+│  employment         │  │  followup           │
+│  employment records │  │  followups,responses│
+│  salary_history     │  │  employment_status  │
+│  evidence,verifs    │  │  attrition_reasons  │
 └─────────────────────┘  └─────────────────────┘
 ┌─────────────────────┐  ┌─────────────────────┐
-│  analytics           │  │  jobs                │
-│  predictions,        │  │  jobs, job_skills,   │
-│  recommendations,    │  │  job_market_data     │
-│  skill_gap_analysis  │  │                     │
+│  analytics          │  │  jobs               │
+│  predictions        │  │  jobs, job_skills   │
+│  recommendations    │  │  job_market_data    │
+│  skill_gap_analysis │  │                     │
 └─────────────────────┘  └─────────────────────┘
 ┌─────────────────────┐  ┌─────────────────────┐
-│  education           │  │  planning            │
-│  education records,  │  │  training_effective- │
-│  skills,             │  │  ness, whatif_scen-  │
-│  trainee_skills      │  │  arios, dq_issues    │
+│  education          │  │  planning           │
+│  education records  │  │  training_effective-│
+│  skills             │  │  ness, whatif_scen- │
+│  trainee_skills     │  │  arios, dq_issues   │
 └─────────────────────┘  └─────────────────────┘
 ```
 
