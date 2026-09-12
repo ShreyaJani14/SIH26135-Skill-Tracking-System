@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2026-orange?style=for-the-badge&logo=india&logoColor=white" />
+<img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2026-orange?style=for-the-badge&logo=india&logoColor=white" /> 
 <img src="https://img.shields.io/badge/Problem%20Statement-SIH%2026135-blue?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Ministry-MSSDS%20%E2%80%A2%20-green?style=for-the-badge" />
 
