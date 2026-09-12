@@ -110,7 +110,7 @@ Today there is **no system** to track:
             │  Auth │ Controllers │ Routes  │
             └─────┬────────────────────┬────┘
                   │                    │ REST
-       ┌──────────▼────────┐  ┌────▼─────────────┐
+       ┌──────────▼────────┐  ┌────────▼─────────┐
        │  8 Schemas        │  │  FastAPI Service │
        │  30+ Tables       │  │  ML Predictions  │
        └───────────────────┘  └──────────────────┘
